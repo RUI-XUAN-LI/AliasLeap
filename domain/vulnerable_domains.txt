@@ -1,3 +1,4 @@
+i.shygo.cn.cdn.cloudflare.net
 thundersky-winston.com.whecloud.com
 coding.cloud.tencent.com
 vip.siyachat.com.bsclink.cn
